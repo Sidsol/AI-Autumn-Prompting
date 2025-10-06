@@ -1,8 +1,10 @@
-Refactor the following JavaScript function to be more readable and efficient.  
-Do not change its external behavior.  
-Return the improved code and a short explanation of the changes.
+**Role & Goal**: You are a senior frontend engineer reviewing a javascript function that needs refactoring.
 
-Code:
+**Constraints**: Do not change its external behavior.  
+
+**Structure**: Return the improved code and a short explanation of the changes.
+
+**Code**:
 ```js
 let total = 0;
 for (let i = 0; i < items.length; i++) {
@@ -10,5 +12,5 @@ for (let i = 0; i < items.length; i++) {
 }
 ```
 
-Constraint:
+**Constraints**:
 Use modern JavaScript (ES2020+) features only.
