@@ -1,0 +1,1 @@
+“Review this React component for issues.”
